@@ -1,0 +1,29 @@
+# Power BI yerel dosyaları
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+*.pbix
+*.tmp
+~$*
+# Geçici paketler
+*.zip
+ekran_tmp/
+
+# UN Comtrade ham ve temizlenmis veri (herkese acik depoya konmaz; yalnizca turetilmis endeks paylasilir)
+veri/comtrade_ham/
+veri/comtrade_2010_2025_ithalat.csv
+veri/comtrade_sade.csv
+# Indirilen ham kaynak belgeleri (resmi PDF/xlsx)
+veri/kaynak_dosyalar/
+# Calisma klasorleri ve onceki surum ekran goruntuleri (depoya konmaz)
+calisma_yeni_veri/
+docs/pano_yama/
+docs/ekran/0*.png
+
+__pycache__/
+*.pyc
+veri/cekim_*.txt
+veri/comtrade_cek_*.py
+veri/filo_veri_sablonu.xlsx
+veri/turetilmis/
+.pbi/
+
